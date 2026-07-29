@@ -1,0 +1,11 @@
+services:
+  recipe-inbox:
+    build: .
+    container_name: mealie-inbox
+    restart: unless-stopped
+
+    env_file:
+      - .env
+
+    volumes:
+      - ./data:/data
