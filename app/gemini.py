@@ -36,7 +36,7 @@ Include quantities where available.
 Most recipes sent will be part of a pack of 3 recipes. Please add a tag to the recipes saying "pack: packname". 
 The json will be sent to mealie so please make sure the json is valid and can be parsed by mealie.
 Return ONLY valid JSON.
-
+In the extras please use an additional name value pair of "pack": "packname" if the recipe is part of a pack of recipes. If it is not part of a pack, put it as none.
 The image section should define the coordinates of where the screenshot can be cropped to produce a clean image of the end result of the recipe. and the name that it came from.
 
 Do not wrap it in markdown.
@@ -72,6 +72,8 @@ The response must be parseable by Python's json.loads(). The schema is as follow
     "transFatContent": "string",
     "unsaturatedFatContent": "string"
   },
+  "extras": {},
+    
   "image": {
     "filename": "string", #include.jpg at the end of the string
     "crop": {
